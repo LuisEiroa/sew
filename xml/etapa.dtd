@@ -1,0 +1,60 @@
+<!ELEMENT etapas (etapa*)>
+<!ELEMENT etapa (longitudEtapa, velMediaGan, desnivel, referencias, galeriaFotos, galeriaVideos, galeriaPodcasts, lugarSalida, lugarMeta, hitos, puntosAnonimos, clasEtapa, clasGeneral, clasEquipo)>
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ELEMENT velMediaGan (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT referencias (referencia, referencia, referencia, referencia*)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT galeriaFotos (foto, (foto, (foto, (foto, foto?)?)?)?)>
+<!ELEMENT foto (#PCDATA)>
+<!ELEMENT galeriaVideos (video, (video, video?)?)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT galeriaPodcasts (podcast, (podcast, podcast?)?)>
+<!ELEMENT podcast (#PCDATA)>
+<!ELEMENT lugarSalida (coordenadas)>
+<!ELEMENT lugarMeta (coordenadas)>
+<!ELEMENT hitos (puerto|sprint)*>
+<!ELEMENT puerto (coordenadas, distancia)>
+<!ELEMENT sprint (coordenadas, distancia)>
+<!ELEMENT distancia (#PCDATA)>
+<!ELEMENT puntosAnonimos (punto*)>
+<!ELEMENT punto (coordenadas, distancia)>
+<!ELEMENT clasEtapa (ciclista, ciclista, ciclista)>
+<!ELEMENT clasGeneral (ciclista, ciclista, ciclista)>
+<!ELEMENT clasEquipo (equipo, equipo, equipo)>
+<!ELEMENT coordenadas (longitud, latitud, altitud)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ELEMENT ciclista EMPTY>
+<!ELEMENT equipo EMPTY>
+
+<!ATTLIST etapa nombreEtapa CDATA #REQUIRED>
+<!ATTLIST etapa numeroEtapa CDATA #REQUIRED>
+<!ATTLIST etapa fechaEtapa CDATA #REQUIRED>
+<!ATTLIST etapa tiempoGan CDATA #REQUIRED>
+<!ATTLIST etapa ciudadIn CDATA #REQUIRED>
+<!ATTLIST etapa ciudadFin CDATA #REQUIRED>
+<!ATTLIST etapa tipoEtapa (llana|montaña|contrarrelojIndividual|contrarrelojEquipos|mediaMontaña) #REQUIRED>
+<!ATTLIST longitudEtapa unidad CDATA #REQUIRED>
+<!ATTLIST velMediaGan unidad CDATA #REQUIRED>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+<!ATTLIST lugarSalida nombre CDATA #REQUIRED>
+<!ATTLIST lugarMeta nombre CDATA #REQUIRED>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+<!ATTLIST puerto nombre CDATA #REQUIRED>
+<!ATTLIST puerto categoria (1|2|3|especial|bonificado) #REQUIRED>
+<!ATTLIST sprint categoria (intermedio|bonificado) #REQUIRED>
+<!ATTLIST punto nombre CDATA #IMPLIED>
+<!ATTLIST ciclista posicion CDATA #REQUIRED>
+<!ATTLIST ciclista nombre CDATA #REQUIRED>
+<!ATTLIST ciclista equipo CDATA #REQUIRED>
+<!ATTLIST ciclista tiempo CDATA #REQUIRED>
+<!ATTLIST ciclista diferencia CDATA #REQUIRED>
+<!ATTLIST equipo posicion CDATA #REQUIRED>
+<!ATTLIST equipo nombre CDATA #REQUIRED>
+<!ATTLIST equipo tiempo CDATA #REQUIRED>
+<!ATTLIST equipo diferencia CDATA #REQUIRED>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1000 520" width="640" height="332.8">
+	<title>Altimetría de la etapa 9: La Vila Joiosa-Villajoyosa a Alto de Aitana-Costa Blanca</title>
+	<desc>Perfil de la etapa con la altitud de cada punto de paso, los puertos de montaña, el sprint intermedio y la distancia en kilómetros desde la salida.</desc>
+	<rect x="0" y="0" width="1000" height="520" rx="0" fill="#FFFFFF" />
+	<line x1="94" y1="420" x2="98" y2="420" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="423" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">0</text>
+	<line x1="94" y1="398.8" x2="98" y2="398.8" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="401.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">200</text>
+	<line x1="94" y1="377.6" x2="98" y2="377.6" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="380.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">400</text>
+	<line x1="94" y1="356.4" x2="98" y2="356.4" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="359.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">600</text>
+	<line x1="94" y1="335.2" x2="98" y2="335.2" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="338.2" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">800</text>
+	<line x1="94" y1="314" x2="98" y2="314" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="317" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">1000</text>
+	<line x1="94" y1="292.8" x2="98" y2="292.8" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="295.8" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">1200</text>
+	<line x1="94" y1="271.6" x2="98" y2="271.6" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="274.6" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">1400</text>
+	<line x1="94" y1="250.4" x2="98" y2="250.4" stroke="#9A9A9A" stroke-width="1" />
+	<text x="91" y="253.4" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#9A9A9A" text-anchor="end">1600</text>
+	<line x1="98" y1="250.4" x2="98" y2="420" stroke="#9A9A9A" stroke-width="1" />
+	<line x1="100" y1="226" x2="100" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="113.2" y1="226" x2="113.2" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="177.3" y1="226" x2="177.3" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="203.7" y1="226" x2="203.7" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="256.7" y1="226" x2="256.7" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="314.7" y1="226" x2="314.7" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="336.9" y1="226" x2="336.9" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="415.5" y1="226" x2="415.5" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="457.3" y1="226" x2="457.3" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="487.2" y1="226" x2="487.2" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="552.5" y1="226" x2="552.5" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="620" y1="226" x2="620" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="653.3" y1="226" x2="653.3" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="674.6" y1="226" x2="674.6" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="697.2" y1="226" x2="697.2" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="714.7" y1="226" x2="714.7" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="777.9" y1="226" x2="777.9" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="821.5" y1="226" x2="821.5" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<line x1="900" y1="226" x2="900" y2="420" stroke="#9A9A9A" stroke-width="0.7" />
+	<polygon points="100,420 100,409.6 113.2,398 177.3,393.5 203.7,397.6 256.7,357 314.7,389.6 336.9,401.6 415.5,352.8 457.3,352.8 487.2,332.1 552.5,361.7 620,311.1 653.3,348.7 674.6,343.4 697.2,312.6 714.7,336.3 777.9,370.4 821.5,377.7 900,256.4 900,420" fill="#E5452B" />
+	<polygon points="203.7,420 203.7,397.6 256.7,357 256.7,420" fill="#B3301C" />
+	<polygon points="336.9,420 336.9,401.6 415.5,352.8 415.5,420" fill="#B3301C" />
+	<polygon points="457.3,420 457.3,352.8 487.2,332.1 487.2,420" fill="#B3301C" />
+	<polygon points="552.5,420 552.5,361.7 620,311.1 620,420" fill="#B3301C" />
+	<polygon points="674.6,420 674.6,343.4 697.2,312.6 697.2,420" fill="#B3301C" />
+	<polygon points="821.5,420 821.5,377.7 900,256.4 900,420" fill="#B3301C" />
+	<line x1="100" y1="420" x2="900" y2="420" stroke="#222222" stroke-width="1" />
+	<text x="100" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">0</text>
+	<text x="177.3" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">18.1</text>
+	<text x="256.7" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">36.7</text>
+	<text x="314.7" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">50.3</text>
+	<text x="415.5" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">73.9</text>
+	<text x="457.3" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">83.7</text>
+	<text x="487.2" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">90.7</text>
+	<text x="552.5" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">106</text>
+	<text x="620" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">121.8</text>
+	<text x="653.3" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">129.6</text>
+	<text x="697.2" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">139.9</text>
+	<text x="777.9" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">158.8</text>
+	<text x="821.5" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">169</text>
+	<text x="900" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="middle">187.4</text>
+	<text x="914" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#222222" text-anchor="start">km</text>
+	<rect x="90.5" y="205" width="19" height="18" rx="4" fill="#2A9FD6" />
+	<text x="100" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">S</text>
+	<text x="117.2" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 117.2 196)">Finestrat / 208 m</text>
+	<text x="181.3" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 181.3 196)">La Nucía / 250 m</text>
+	<text x="207.7" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 207.7 196)">Callosa d'en Sarrià / 211 m</text>
+	<text x="260.7" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 260.7 196)" font-weight="bold">Puerto de Tárbena / 594 m</text>
+	<rect x="247.2" y="205" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="256.7" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+	<text x="318.7" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 318.7 196)">Parcent / 287 m</text>
+	<text x="340.9" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 340.9 196)">Orba / 174 m</text>
+	<text x="419.5" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 419.5 196)" font-weight="bold">Puerto de El Miserat / 634 m</text>
+	<rect x="406" y="205" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="415.5" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+	<text x="461.3" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 461.3 196)">Alcalá de la Jovada / 634 m</text>
+	<text x="491.2" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 491.2 196)" font-weight="bold">Puerto de Tollos / 829 m</text>
+	<rect x="477.7" y="205" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="487.2" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+	<text x="556.5" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 556.5 196)">Gorga / 550 m</text>
+	<text x="624" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 624 196)" font-weight="bold">Puerto de Tudons / 1027 m</text>
+	<rect x="610.5" y="205" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="620" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+	<text x="657.3" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 657.3 196)">Penáguila / 673 m</text>
+	<text x="678.6" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 678.6 196)">Sprint intermedio / 723 m</text>
+	<rect x="661.6" y="205" width="26" height="18" rx="4" fill="#C9D445" />
+	<text x="674.6" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">SP</text>
+	<text x="701.2" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 701.2 196)" font-weight="bold">Puerto de Benifallim / 1013 m</text>
+	<rect x="687.7" y="227" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="697.2" y="240.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+	<text x="718.7" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 718.7 196)">La Torre de les Maçanes / 790 m</text>
+	<text x="781.9" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 781.9 196)">Relleu / 468 m</text>
+	<text x="825.5" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#222222" text-anchor="start" transform="rotate(-90 825.5 196)">Sella / 399 m</text>
+	<rect x="890.5" y="205" width="19" height="18" rx="4" fill="#E5452B" />
+	<text x="900" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">M</text>
+	<rect x="890.5" y="227" width="19" height="18" rx="4" fill="#A45AA0" />
+	<text x="900" y="240.5" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+	<text x="54" y="420" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#222222" text-anchor="start" transform="rotate(-90 54 420)" font-weight="bold">LA VILA JOIOSA-VILLAJOYOSA / 98 m</text>
+	<text x="924" y="420" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#222222" text-anchor="start" transform="rotate(-90 924 420)" font-weight="bold">ALTO DE AITANA-COSTA BLANCA / 1543 m</text>
+	<text x="500" y="476" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Desnivel positivo: 5.166 m</text>
+</svg>

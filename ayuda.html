@@ -1,0 +1,177 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Luis Eiroa" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html" title="Ir a la página principal">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href = "index.html" title ="Página de Inicio">Inicio</a>
+            <a href = "ciclista.html" title ="Información sobre Nicholas Schultz">Ciclista</a>
+            <a href = "equipo.html" title ="Información sobre NSN CYCLING TEAM">Equipo</a>
+            <a href = "etapa.html" title ="Información sobre la 9ª etapa">Etapa</a>
+            <a href = "meteorologia.html" title="Información sobre el clima">Meteorología</a>
+            <a href = "clasificaciones.php" title="Clasificaciones de la Vuelta2026">Clasificaciones</a>
+            <a href = "juegos.html" title="Juegos sobre la Vuelta2026">Juegos</a>
+            <a href = "ayuda.html" title="Página de ayuda" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-hidden="true">&gt;&gt;</li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>
+                Es la página de bienvenida de la web. Desde aquí puedes ir al resto de páginas con el menú que
+                aparece arriba.
+            </p>
+            <p>
+                En el apartado "Instantáneas de LaVuelta" verás un carrusel con cinco fotografías de La Vuelta
+                obtenidas de Flickr. La imagen cambia sola cada tres segundos y, al llegar a la última, vuelve a
+                empezar por la primera.
+            </p>
+            <p>
+                Debajo del carrusel está la sección "Noticias", con las últimas noticias sobre La Vuelta y el
+                NSN Cycling Team. De cada noticia se muestran el titular y un resumen, y un enlace para leerla
+                completa en el medio que la publicó, que se abre en una pestaña nueva.
+            </p>
+            <p>
+                En móviles y tabletas el menú está oculto para ahorrar espacio. Pulsa el botón ☰ que aparece
+                debajo del título para abrirlo; el botón cambia a una x, que sirve para volver a cerrarlo.
+            </p>
+            <p>
+                Todas las páginas tienen un buscador debajo de la cabecera. Escribe una palabra y pulsa la lupa
+                o la tecla Intro: las apariciones de esa palabra en la página se resaltan, sin importar si están
+                en mayúsculas o minúsculas. Al hacer una búsqueda nueva, desaparece el resaltado de la anterior.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>
+                Aquí conocerás a Nicholas Schultz, corredor del NSN Cycling Team. Verás su fotografía, sus datos
+                personales, los equipos en los que ha corrido y sus resultados de la temporada 2025. También
+                puedes ver un vídeo de presentación de su equipo y escuchar un audio con la historia del equipo.
+                Para reproducirlos, pulsa el botón de play.
+            </p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>
+                Esta página presenta al NSN Cycling Team: su nombre, su código UCI, el país al que representa, su
+                director, su categoría y un enlace a su ficha en la web oficial de La Vuelta. Debajo aparecen los
+                ocho corredores que forman su alineación en La Vuelta 2026, ordenados por dorsal. De cada uno se
+                muestran su nombre, una imagen, su número de dorsal, su fecha de nacimiento y su país.
+            </p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>
+                Esta página muestra toda la información de la etapa 9, de La Vila Joiosa-Villajoyosa al Alto de
+                Aitana. Al entrar verás un botón para seleccionar el archivo XML de la etapa: pulsa sobre él y
+                elige el archivo etapaEsquema.xml de tu equipo. La página se completará con los datos del archivo
+                y el botón desaparecerá.
+            </p>
+            <p>
+                Una vez cargado el archivo, el título indica el número de la etapa, la salida, la meta y la fecha.
+                Debajo encontrarás la longitud, el desnivel, el tiempo y la velocidad media del ganador, las
+                coordenadas de la salida y de la meta, y enlaces a páginas de referencia. También se muestran las
+                clasificaciones de la etapa, general y general por equipos, las fotografías, el vídeo y el podcast
+                de la etapa, y el gráfico de altimetría con el perfil del recorrido.
+            </p>
+            <p>
+                Al final de la página hay un mapa dinámico con el recorrido de la etapa dibujado como una línea y
+                un marcador en el punto de salida. Puedes moverte por el mapa arrastrándolo y acercarte o alejarte
+                con los botones + y - o con la rueda del ratón.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>
+                Aquí encontrarás información sobre Villajoyosa, la ciudad de salida de la etapa 9: el país en el
+                que se encuentra, su gentilicio, su número de habitantes y las coordenadas de un punto central de
+                la ciudad.
+            </p>
+            <p>
+                Debajo aparece el tiempo meteorológico actual en Villajoyosa, obtenido de OpenWeatherMap: un icono
+                con el estado del cielo, la temperatura, la sensación térmica, la humedad, la presión atmosférica,
+                la velocidad y la dirección del viento, y las horas de salida y puesta del sol. Los datos se
+                actualizan cada vez que se carga la página.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>
+                Aquí encontrarás un juego de preguntas sobre la etapa 9 de La Vuelta. Rellena las respuestas
+                y pulsa el botón "Enviar respuestas". Debajo del formulario aparecerá tu puntuación, junto con
+                la dureza que le has dado a la etapa y tu descripción. En la pregunta de los hitos puedes marcar
+                varias opciones. Si falta alguna respuesta obligatoria, se te avisará antes de corregir.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>
+                Esta página explica qué puedes encontrar en cada apartado de la web. Para moverte entre las
+                páginas, usa el menú de arriba. Si tienes alguna duda, escribe al autor al correo que aparece
+                al final de cada página.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Luis Eiroa Riera</p>
+        <address>
+        <a href="mailto:UO288422@uniovi.es">UO288422@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+	<Document>
+		<name>Etapa 9: La Vila Joiosa-Villajoyosa a Alto de Aitana-Costa Blanca</name>
+		<Style id="salidaMeta">
+			<IconStyle>
+				<color>ff0000ff</color>
+				<scale>1.1</scale>
+				<Icon>
+					<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+				</Icon>
+			</IconStyle>
+		</Style>
+		<Style id="puerto">
+			<IconStyle>
+				<color>ff00ff00</color>
+				<scale>1.1</scale>
+				<Icon>
+					<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+				</Icon>
+			</IconStyle>
+		</Style>
+		<Style id="sprint">
+			<IconStyle>
+				<color>ffff0000</color>
+				<scale>1.1</scale>
+				<Icon>
+					<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+				</Icon>
+			</IconStyle>
+		</Style>
+		<Style id="anonimo">
+			<IconStyle>
+				<color>ff00ffff</color>
+				<scale>1.1</scale>
+				<Icon>
+					<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+				</Icon>
+			</IconStyle>
+		</Style>
+		<Style id="recorrido">
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>4</width>
+			</LineStyle>
+		</Style>
+		<Placemark>
+			<name>Recorrido de la etapa</name>
+			<styleUrl>#recorrido</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>
+-0.23423181076334956,38.50401280899416,98.0
+-0.21277540584413152,38.56786938442366,208.0
+-0.13044456312801547,38.61340608005687,250.0
+-0.1212927089129167,38.651530988681166,211.0
+-0.1036892213768565,38.695781961925896,594.0
+-0.06641148107747863,38.74513609033003,287.0
+-0.062080921706865,38.78024864944867,174.0
+-0.17433911435500735,38.828881488801194,634.0
+-0.252321362730758,38.795070506058565,634.0
+-0.26801733008253603,38.76342617916391,829.0
+-0.35646193478746707,38.719913585603805,550.0
+-0.32481893521159905,38.650767020469324,1027.0
+-0.35992853701941435,38.679552629364686,673.0
+-0.4002090505813984,38.66254917322556,723.0
+-0.40409256333394683,38.643816858883845,1013.0
+-0.4192712778517999,38.6069556393235,790.0
+-0.31061909960968725,38.58772976873825,468.0
+-0.2730112254332848,38.60855254066641,399.0
+-0.2670504174729863,38.65317672066205,1543.0
+</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>Salida: La Vila Joiosa-Villajoyosa</name>
+			<description>Km 0.0 - 98 m</description>
+			<styleUrl>#salidaMeta</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.23423181076334956,38.50401280899416,98.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Finestrat</name>
+			<description>Km 3.1 - 208 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.21277540584413152,38.56786938442366,208.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>La Nucía</name>
+			<description>Km 18.1 - 250 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.13044456312801547,38.61340608005687,250.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Callosa d'en Sarrià</name>
+			<description>Km 24.3 - 211 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.1212927089129167,38.651530988681166,211.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Puerto de Tárbena (categoría 2)</name>
+			<description>Km 36.7 - 594 m</description>
+			<styleUrl>#puerto</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.1036892213768565,38.695781961925896,594.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parcent</name>
+			<description>Km 50.3 - 287 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.06641148107747863,38.74513609033003,287.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Orba</name>
+			<description>Km 55.5 - 174 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.062080921706865,38.78024864944867,174.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Puerto de El Miserat (categoría 1)</name>
+			<description>Km 73.9 - 634 m</description>
+			<styleUrl>#puerto</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.17433911435500735,38.828881488801194,634.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Alcalá de la Jovada</name>
+			<description>Km 83.7 - 634 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.252321362730758,38.795070506058565,634.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Puerto de Tollos (categoría 3)</name>
+			<description>Km 90.7 - 829 m</description>
+			<styleUrl>#puerto</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.26801733008253603,38.76342617916391,829.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gorga</name>
+			<description>Km 106.0 - 550 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.35646193478746707,38.719913585603805,550.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Puerto de Tudons (categoría 2)</name>
+			<description>Km 121.8 - 1027 m</description>
+			<styleUrl>#puerto</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.32481893521159905,38.650767020469324,1027.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Penáguila</name>
+			<description>Km 129.6 - 673 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.35992853701941435,38.679552629364686,673.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Sprint intermedio</name>
+			<description>Km 134.6 - 723 m</description>
+			<styleUrl>#sprint</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.4002090505813984,38.66254917322556,723.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Puerto de Benifallim (categoría 2)</name>
+			<description>Km 139.9 - 1013 m</description>
+			<styleUrl>#puerto</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.40409256333394683,38.643816858883845,1013.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>La Torre de les Maçanes</name>
+			<description>Km 144.0 - 790 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.4192712778517999,38.6069556393235,790.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Relleu</name>
+			<description>Km 158.8 - 468 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.31061909960968725,38.58772976873825,468.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Sella</name>
+			<description>Km 169.0 - 399 m</description>
+			<styleUrl>#anonimo</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.2730112254332848,38.60855254066641,399.0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Meta: Alto de Aitana-Costa Blanca - Alto de Aitana (categoría 1)</name>
+			<description>Km 187.4 - 1543 m</description>
+			<styleUrl>#salidaMeta</styleUrl>
+			<Point>
+				<altitudeMode>clampToGround</altitudeMode>
+				<coordinates>-0.2670504174729863,38.65317672066205,1543.0</coordinates>
+			</Point>
+		</Placemark>
+	</Document>

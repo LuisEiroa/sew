@@ -1,0 +1,263 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Luis Eiroa Riera */
+/*  Correo electrónico (uniovi):uo288422@uniovi.es*/
+/*  Grupo de laboratorio: 11             */
+/* ***************************************/
+
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/* Multimedia de ciclista.html y etapa.html */
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+}
+
+/* Alineación de corredores de equipo.html: solo las fichas con imagen */
+/* Especificidad: 003 */
+section:has(article > img) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 004 */
+section:has(article > img) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Especificidad: 002 */
+body > header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Herramientas: buscador y enlace Admin */
+/* Especificidad: 003 */
+body > div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    justify-self: end;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em;
+}
+
+/* Especificidad: 001 */
+search {
+    border: 0.1em solid;
+}
+
+/* Migas: el nav que va justo después de las herramientas */
+/* Especificidad: 004 */
+body > div:has(search) + nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 002 */
+body > main {
+    grid-area: contenido;
+}
+
+/* Especificidad: 002 */
+body > footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Especificidad: 001 */
+form {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especificidad: 002 */
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    min-width: 0;
+}
+
+/* Especificidad: 003 */
+form > fieldset > label {
+    margin-top: 0.5em;
+}
+
+/* Especificidad: 003 */
+form > fieldset > fieldset {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    padding: 0;
+}
+
+/* Especificidad: 003 */
+form > fieldset > button {
+    align-self: center;
+}
+
+/* Especificidad: 003 */
+form > fieldset > textarea {
+    max-width: 100%;
+}
+
+/* Mapa dinámico de etapa.html */
+/* Especificidad: 002 */
+main > div {
+    width: 100%;
+    max-width: 50em;
+    height: 25em;
+    margin: 1em 0;
+    border: 0.1em solid;
+}
+
+/* Tabletas */
+@media (max-width: 1024px) {
+
+    /* Especificidad: 003 */
+    section:has(article > img) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Especificidad: 002,003 */
+    body > header, body > div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 003 */
+    body > header > nav {
+        display: none;
+        align-self: stretch;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    /* Especificidad: 004 */
+    body > header > nav > a {
+        flex: 1;
+        text-align: center;
+    }
+
+    /* Especificidad: 004 */
+    body > div:has(search) + nav {
+        display: none;
+    }
+
+    /* Especificidad: 002,002 */
+    main video, main audio {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 003 */
+    main > section > img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+
+    /* Especificidad: 003 */
+    section:has(article > img) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /* Especificidad: 003 */
+    body > header > nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+    }
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 002 */
+    main > div {
+        max-width: none; /*ADVERTENCIA: redefinición de la propiedad con valor original 50em */
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
+    }
+
+    /* Tablas de clasificaciones de clasificaciones.php */
+    /* Especificidad: 001 */
+    pre {
+        overflow-x: auto;
+    }
+}
