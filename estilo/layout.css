@@ -33,7 +33,6 @@ section:has(picture) > ul {
     list-style: none;
 }
 
-/* Multimedia de ciclista.html y etapa.html */
 /* Especificidad: 002 */
 section:has(video) {
     display: flex;
@@ -42,7 +41,6 @@ section:has(video) {
     gap: 1em;
 }
 
-/* Alineación de corredores de equipo.html: solo las fichas con imagen */
 /* Especificidad: 003 */
 section:has(article > img) {
     display: grid;
@@ -85,7 +83,6 @@ header > button {
     display: none;
 }
 
-/* Herramientas: buscador y enlace Admin */
 /* Especificidad: 003 */
 body > div:has(search) {
     grid-area: herramientas;
@@ -101,7 +98,6 @@ search {
     border: 0.1em solid;
 }
 
-/* Migas: el nav que va justo después de las herramientas */
 /* Especificidad: 004 */
 body > div:has(search) + nav {
     grid-area: migas;
@@ -255,7 +251,6 @@ main > div {
         height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
     }
 
-    /* Tablas de clasificaciones de clasificaciones.php */
     /* Especificidad: 001 */
     pre {
         overflow-x: auto;

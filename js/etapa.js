@@ -242,13 +242,11 @@ class CargadorKML {
         }
     }
 
-    /* Convierte un color KML (aabbggrr) a un color CSS (#rrggbb) */
     colorKMLaCSS(colorKML) {
         const c = colorKML.trim();
         return "#" + c.substring(6, 8) + c.substring(4, 6) + c.substring(2, 4);
     }
 
-    /* Convierte el texto "lon,lat,alt" de un KML en [lat, lon] para Leaflet */
     leerCoordenadas(texto) {
         const [longitud, latitud] = texto.trim().split(",").map(Number);
         return [latitud, longitud];
@@ -257,7 +255,6 @@ class CargadorKML {
     procesarArchivoKML() {
         const documento = new DOMParser().parseFromString(this.xml, "application/xml");
 
-        // Estilos del KML: color de los iconos y de la línea
         const estilos = {};
         for (const estilo of documento.getElementsByTagName("Style")) {
             const id = estilo.getAttribute("id");
@@ -276,7 +273,6 @@ class CargadorKML {
             }
         }
 
-        // Marcas (puntos) y recorrido (línea)
         this.puntos_kml = [];
         this.marcas = [];
         for (const marca of documento.getElementsByTagName("Placemark")) {
@@ -300,7 +296,6 @@ class CargadorKML {
             }
         }
 
-        // Si el KML no tuviera línea, el recorrido une los puntos en orden
         if (this.puntos_kml.length === 0) {
             this.puntos_kml = this.marcas.map(marca => marca.posicion);
         }
@@ -319,11 +314,8 @@ class CargadorKML {
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }).addTo(mapa);
 
-        // Recorrido de la etapa con el color y el grosor del KML
         L.polyline(this.puntos_kml, { color: this.colorLinea, weight: this.grosorLinea }).addTo(mapa);
 
-        // Puntos del KML con sus colores: salida y meta en rojo, puertos en verde,
-        // sprints en azul y puntos de paso en amarillo
         this.marcas.forEach(marca => {
             const contenido = document.createElement("p");
             const titulo = document.createElement("strong");
@@ -339,12 +331,10 @@ class CargadorKML {
             }).addTo(mapa).bindPopup(contenido);
         });
 
-        // Marcador en el punto de salida
         L.marker(this.salida, { alt: "Salida de la etapa" })
          .addTo(mapa)
          .bindPopup("Salida de la etapa");
 
-        // Centrado en la salida, con el zoom necesario para que se vea todo el recorrido
         const [latitudSalida, longitudSalida] = this.salida;
         let distanciaLatitud = 0;
         let distanciaLongitud = 0;

@@ -16,38 +16,31 @@ class Formulario {
 
         this.puntuacion = 0;
 
-        // Preguntas que no puntúan: se guardan para el mensaje final
         this.dureza = form.querySelector('input[name="dureza"]').value;
         this.descripcion = form.querySelector('textarea[name="descripcion"]').value;
         this.usuario = form.querySelector('input[name="nombre"]').value;
 
-        // 1. Número de la etapa
         if (form.querySelector('input[name="numero-etapa"]').value === "9") {
             this.puntuacion++;
         }
 
-        // 2. Fecha
         if (form.querySelector('input[name="fecha"]').value === "2026-08-30") {
             this.puntuacion++;
         }
 
-        // 3. Salida
         if (form.querySelector('select[name="salida"]').value === "villajoyosa") {
             this.puntuacion++;
         }
 
-        // 4. Llegada
         if (form.querySelector('select[name="llegada"]').value === "alto-de-aitana") {
             this.puntuacion++;
         }
 
-        // 5. Tipo de etapa
         const tipo = form.querySelector('input[name="tipo"]:checked');
         if (tipo !== null && tipo.value === "montana") {
             this.puntuacion++;
         }
 
-        // 6. Hitos: deben estar marcados exactamente los correctos
         const hitosCorrectos = ["puerto", "sprint-intermedio"];
         const hitosMarcados = [...form.querySelectorAll('input[name="hitos"]:checked')]
                                   .map(casilla => casilla.value);
@@ -56,12 +49,10 @@ class Formulario {
             this.puntuacion++;
         }
 
-        // 7. Longitud
         if (parseFloat(form.querySelector('input[name="longitud"]').value) === 187.4) {
             this.puntuacion++;
         }
 
-        // 8. Desnivel
         if (parseInt(form.querySelector('input[name="desnivel"]').value) === 5166) {
             this.puntuacion++;
         }

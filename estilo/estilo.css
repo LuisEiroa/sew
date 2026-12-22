@@ -64,7 +64,6 @@ nav a[aria-current="page"] {
     font-weight: bold;
 }
 
-/* Migas: el nav que va justo después del bloque de Herramientas */
 /* Especificidad: 004 */
 div:has(search) + nav > ol {
     list-style: none;
