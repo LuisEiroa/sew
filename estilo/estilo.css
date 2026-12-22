@@ -103,9 +103,3 @@ section:has(picture) > ul > li:nth-child(4) {
 input[type="search"] {
     border: none;
 }
-
-/* Especificidad: 001 */
-mark {
-    background-color: var(--color-secundario);
-    color: var(--color-principal);
-}
